@@ -1,0 +1,6 @@
+{
+  "name": "MandarinCue — Dynamic Situational Chinese Course",
+  "description": "100% client-side situational Mandarin Chinese course with simplified characters, tone-marked Pinyin, zh-CN audio, 24 lessons across 8 real-life scenarios, mini-challenges, and instant link/WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
